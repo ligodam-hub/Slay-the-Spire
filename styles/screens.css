@@ -1,0 +1,211 @@
+.screen-menu {
+    justify-content: center;
+    align-items: center;
+}
+
+.menu-stage {
+    width: min(560px, calc(100% - 48px));
+    padding: 44px 40px;
+    border-radius: 32px;
+    text-align: center;
+    background:
+        linear-gradient(180deg, rgba(8, 19, 24, 0.78), rgba(6, 12, 16, 0.92)),
+        rgba(0, 0, 0, 0.36);
+    border: 1px solid rgba(216, 184, 126, 0.2);
+    box-shadow: var(--shadow);
+}
+
+.menu-stage h1 {
+    font-size: clamp(52px, 8vw, 88px);
+    line-height: 0.96;
+    text-shadow: 0 8px 30px rgba(0, 0, 0, 0.35);
+}
+
+.menu-copy {
+    margin: 18px auto 0;
+    max-width: 460px;
+    line-height: 1.8;
+    color: var(--muted);
+    font-size: 15px;
+}
+
+.menu-actions {
+    margin-top: 28px;
+    display: grid;
+    gap: 14px;
+}
+
+.menu-btn {
+    width: 100%;
+    padding: 17px 20px;
+    border-radius: 16px;
+    font-size: 18px;
+    color: var(--text);
+    border: 1px solid rgba(214, 179, 119, 0.18);
+    background:
+        linear-gradient(180deg, rgba(31, 50, 56, 0.92), rgba(18, 28, 33, 0.96)),
+        rgba(0, 0, 0, 0.2);
+}
+
+.menu-btn-primary {
+    color: #24150f;
+    font-weight: 700;
+    background: linear-gradient(180deg, #e2c78f, #bb8741);
+    box-shadow: 0 12px 28px rgba(210, 176, 106, 0.18);
+}
+
+.menu-credit {
+    margin-top: 18px;
+    font-size: 12px;
+    letter-spacing: 0.12em;
+    color: rgba(239, 229, 207, 0.58);
+    text-transform: uppercase;
+}
+
+.skill-grid,
+.equipped-skill-list,
+.enemy-editor-list {
+    display: grid;
+    gap: 14px;
+}
+
+.skill-item,
+.equipped-skill-item,
+.enemy-row {
+    position: relative;
+    display: grid;
+    gap: 14px;
+    align-items: center;
+    padding: 16px;
+    border-radius: 20px;
+    border: 1px solid rgba(219, 184, 124, 0.14);
+    background:
+        linear-gradient(180deg, rgba(18, 34, 40, 0.76), rgba(10, 20, 25, 0.96)),
+        rgba(0, 0, 0, 0.2);
+}
+
+.skill-item {
+    grid-template-columns: 64px minmax(0, 1fr) auto;
+    text-align: left;
+}
+
+.skill-item.is-selected {
+    border-color: rgba(117, 180, 118, 0.6);
+    box-shadow: inset 0 0 0 1px rgba(117, 180, 118, 0.28);
+}
+
+.skill-icon-shell {
+    width: 64px;
+    height: 64px;
+    border-radius: 18px;
+    overflow: hidden;
+    position: relative;
+    border: 1px solid rgba(214, 179, 119, 0.24);
+    background: linear-gradient(180deg, rgba(22, 38, 46, 0.92), rgba(10, 19, 24, 0.98));
+}
+
+.skill-icon-shell img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+}
+
+.skill-icon-fallback {
+    display: none;
+    place-items: center;
+    font-size: 11px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+    color: var(--muted);
+}
+
+.skill-copy {
+    min-width: 0;
+}
+
+.skill-copy h4,
+.enemy-copy h4 {
+    margin: 0 0 6px;
+    font-family: var(--title-font);
+    font-size: 22px;
+}
+
+.skill-copy p,
+.enemy-copy p,
+.equipped-skill-item p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+.skill-cta,
+.equipped-slot-chip {
+    padding: 8px 12px;
+    border-radius: 999px;
+    font-size: 12px;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+}
+
+.skill-cta {
+    color: #24150f;
+    background: linear-gradient(180deg, #dfc38c, #bb8741);
+}
+
+.equipped-skill-item {
+    grid-template-columns: 64px minmax(0, 1fr) auto;
+}
+
+.equipped-slot-chip {
+    color: var(--gold);
+    background: rgba(210, 176, 106, 0.09);
+    border: 1px solid rgba(210, 176, 106, 0.16);
+}
+
+.equipped-skill-remove {
+    padding: 10px 14px;
+    border-radius: 999px;
+    background: rgba(142, 47, 47, 0.16);
+    color: #f0d5ca;
+    border: 1px solid rgba(208, 104, 63, 0.35);
+}
+
+.enemy-row {
+    grid-template-columns: 92px minmax(0, 1fr) 124px;
+}
+
+.enemy-editor-portrait {
+    width: 92px;
+    height: 92px;
+    border-radius: 22px;
+}
+
+.enemy-copy {
+    min-width: 0;
+}
+
+.enemy-copy small {
+    display: block;
+    margin-top: 6px;
+    color: rgba(239, 229, 207, 0.56);
+}
+
+.enemy-row input {
+    width: 100%;
+    padding: 12px 14px;
+    border-radius: 14px;
+    border: 1px solid rgba(210, 176, 106, 0.24);
+    color: var(--text);
+    background: rgba(4, 11, 15, 0.78);
+    text-align: center;
+    font-size: 24px;
+    font-weight: 700;
+}
+
+.enemy-row label {
+    display: grid;
+    gap: 8px;
+    font-size: 13px;
+    color: var(--muted);
+}
+
